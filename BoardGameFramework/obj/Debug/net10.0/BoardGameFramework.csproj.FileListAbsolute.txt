@@ -1,0 +1,14 @@
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\bin\Debug\net10.0\BoardGameFramework.exe
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\bin\Debug\net10.0\BoardGameFramework.deps.json
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\bin\Debug\net10.0\BoardGameFramework.runtimeconfig.json
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\bin\Debug\net10.0\BoardGameFramework.dll
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\bin\Debug\net10.0\BoardGameFramework.pdb
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.AssemblyInfoInputs.cache
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.AssemblyInfo.cs
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.csproj.CoreCompileInputs.cache
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.dll
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\refint\BoardGameFramework.dll
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.pdb
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\BoardGameFramework.genruntimeconfig.cache
+C:\Users\Soban\Downloads\IFN584_Assignment3\BoardGameFramework\obj\Debug\net10.0\ref\BoardGameFramework.dll

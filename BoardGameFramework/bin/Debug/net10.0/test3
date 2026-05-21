@@ -1,0 +1,66 @@
+{
+  "GameType": "Notakto",
+  "CurrentPlayerIndex": 0,
+  "Rows": 3,
+  "Columns": 3,
+  "IsHumanVsComputer": false,
+  "BoardValues": [
+    "X",
+    "X",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "X",
+    "X",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "MoveHistoryData": [
+    {
+      "Row": 0,
+      "Column": 0,
+      "BoardIndex": 0,
+      "Value": "X",
+      "PlayerNumber": 1
+    },
+    {
+      "Row": 0,
+      "Column": 1,
+      "BoardIndex": 0,
+      "Value": "X",
+      "PlayerNumber": 2
+    },
+    {
+      "Row": 0,
+      "Column": 0,
+      "BoardIndex": 1,
+      "Value": "X",
+      "PlayerNumber": 1
+    },
+    {
+      "Row": 0,
+      "Column": 1,
+      "BoardIndex": 1,
+      "Value": "X",
+      "PlayerNumber": 2
+    }
+  ]
+}
